@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tap to Earn</title>
+    <style>
+        body { text-align: center; font-family: sans-serif; background: #1a1a1a; color: white; padding-top: 50px; }
+        #coin { width: 200px; cursor: pointer; transition: transform 0.1s; }
+        #coin:active { transform: scale(0.9); }
+        #score { font-size: 2em; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>TAP THE COIN!</h1>
+    <!-- A simple gold circle for now -->
+    <div id="coin" style="font-size: 100px; margin: 0 auto;">🪙</div>
+    <div id="score">0</div>
+
+    <script>
+        let count = 0;
+        const coin = document.getElementById('coin');
+        const score = document.getElementById('score');
+
+        coin.addEventListener('click', () => {
+            count++;
+            score.innerText = count;
+        });
+    </script>
+</body>
+</html>
